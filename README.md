@@ -1,2 +1,2 @@
-# AdAstra
+# ad astra
 Agentic Framework
